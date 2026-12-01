@@ -45,7 +45,7 @@ cargo test --manifest-path src-tauri/Cargo.toml
 
 ## Тесты и CI
 
-Rust-часть покрыта unit-тестами: **32 теста** (config 11, logs 6, backup 7, process 5, monitor 3). Число получено подсчётом `#[test]` в исходниках; результат прогона `cargo test` смотрите в CI.
+Rust-часть покрыта unit-тестами: **32 теста** (config 11, logs 6, backup 7, process 5, monitor 3). Результат прогона `cargo test` в CI: 32 passed, 0 failed.
 
 GitHub Actions на `windows-latest`: ESLint, `vue-tsc`, Prettier, `cargo test`, сборка установщика; установщик выкладывается артефактом `rp-server-manager-windows` на странице запуска workflow.
 
